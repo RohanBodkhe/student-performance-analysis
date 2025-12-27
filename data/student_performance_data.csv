@@ -1,0 +1,7 @@
+Student_ID,Student_Name,Gender,Department,Attendance_Percentage,Study_Hours_Per_Week,Math_Marks,Science_Marks,English_Marks,Total_Marks,GPA,Performance
+101,Amit,Male,Science,92,18,85,88,78,251,8.5,High
+102,Priya,Female,Commerce,85,15,72,70,75,217,7.2,Medium
+103,Rahul,Male,Arts,60,8,55,58,62,175,5.8,Low
+104,Neha,Female,Science,95,20,90,92,88,270,9.1,High
+105,Sachin,Male,Commerce,70,12,65,60,68,193,6.5,Medium
+106,Pooja,Female,Arts,58,7,50,52,55,157,5.2,Low
